@@ -6,7 +6,7 @@ For now it's only support 2 language. You can help for add other languages on tr
 
 https://www.transifex.com/halil-selcuk/m...ic-plugin/
 
-##Group Permissions
+##User Group Permissions
 You can choose which group can add profile music.
 
 ##User Permissions
