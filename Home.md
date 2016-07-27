@@ -54,6 +54,6 @@ Remote connections may be disabled by your provider. Try disable verifiers and S
 
 [Türkçe Bilgilendirme ve Yardım](https://halilselcuk.blogspot.com.tr/2016/07/mybb-profil-muzigi-eklentisi.html)
 
-Thanks for the help to brother. :)
+Thanks for help to brother. :)
 
 Apologize for my bad English grammar. I hope it is understandable.
