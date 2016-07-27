@@ -50,7 +50,7 @@ Remote connections may be disabled by your provider. Try disable verifiers and S
 
 [MyBB Mods Page](http://community.mybb.com/mods.php?action=view&pid=75)
 
-[Support Page](http://halilselcuk.blogspot.com.tr/2016/07/mybb-profile-music-plugin.html)
+[Support Page](http://halilselcuk.blogspot.com/2016/07/mybb-profile-music-plugin.html)
 
 
 Thanks for the help to brother. :)
