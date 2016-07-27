@@ -55,4 +55,4 @@ Remote connections may be disabled by your provider. Try disable verifiers and S
 
 Thanks for the help to brother. :)
 
-Apologize for my bad English grammar.I hope it is understandable.
+Apologize for my bad English grammar. I hope it is understandable.
