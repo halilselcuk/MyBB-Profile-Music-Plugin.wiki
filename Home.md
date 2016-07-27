@@ -45,10 +45,14 @@ Code:
 
 ## Invalid Errors
 Remote connections may be disabled by your provider. Try disable verifiers and SoundCloud settings.
+
+
+
 [MyBB Mods Page](http://community.mybb.com/mods.php?action=view&pid=75)
+
 [Support Page](http://halilselcuk.blogspot.com.tr/2016/07/mybb-profile-music-plugin.html)
 
 
 Thanks for the help to brother. :)
 
-_______Apologize for my bad English grammar.I hope it is understandable.  _______
+Apologize for my bad English grammar.I hope it is understandable.
