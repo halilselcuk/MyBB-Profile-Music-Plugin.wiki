@@ -50,7 +50,7 @@ Remote connections may be disabled by your provider. Try disable verifiers and S
 
 [Support Page](http://halilselcuk.blogspot.com/2016/07/mybb-profile-music-plugin.html)
 
-[Türkçe Bilgilendirme ve Yardım](https://halilselcuk.blogspot.com.tr/2016/07/mybb-profil-muzigi-eklentisi.html)
+[Profil Müziği Eklentisi Türkçe Bilgilendirme ve Yardım](https://halilselcuk.blogspot.com.tr/2016/07/mybb-profil-muzigi-eklentisi.html)
 
 Thanks for help to brother. :)
 
