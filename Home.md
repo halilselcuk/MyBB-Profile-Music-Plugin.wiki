@@ -2,9 +2,7 @@ This plugin allow users to put their favorite song's link in their profile to pl
 
 #Features:
 ##Multilanguage Support
-For now it's only support 2 language. You can help for add other languages on transifex.com.
-
-https://www.transifex.com/halil-selcuk/m...ic-plugin/
+For now it's only support 2 language. 
 
 ##User Group Permissions
 You can choose which group can add profile music.
