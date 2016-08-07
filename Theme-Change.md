@@ -4,7 +4,7 @@ New templates are created when you install new themes. Plugin codes is not autom
 You can add codes easily with this feature. 
 Go your plugin manager -> you can find this feature on the Profile Music Plugin's description.
 
-## Manually Add Code
+## Manually Add
 Template Code Adder feauture may be not work if your new theme not compatible with default theme. You can manually add codes.
 
 ### If you can't see profile music player on user profile: 
