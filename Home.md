@@ -20,11 +20,10 @@ It's have 6 settings. You can activate autoplay feature, change SoundCloud API p
 You can customize YouTube player, HTML5 player, profile music update fields. This templates can be find with prefix profilmuzigiek_ in Global Templates.
 
 ## Verifiers
-This feature checks whether the user's link is correct and reachable. Show warning message to user if link is not incorrect or cannot reachable. SoundCloud and YouTube links are verifiying with oEmbed, but hotlink sound links are verifiying with audio tag which kind of MIME type.
-
+This feature checks whether the user's link is correct and reachable. Show warning message to user if link is not incorrect or cannot reachable. SoundCloud and YouTube links are verifiying with oEmbed, but hotlink sound links are verifiying with audio tag which kind of MIME type. Hotlink sound URL's checking if is HTTPS.
 
 # Demo:
-http://demomybb.tk
+https://demomybb.tk
 
 # Previews
 ![](https://community.mybb.com/uploads/mods/previews/preview_87621_1469574669_ad8d9a4dcd643a141c24382367a2d3af.png)
@@ -43,10 +42,6 @@ http://demomybb.tk
 
 [MyBB Mods Page](http://community.mybb.com/mods.php?action=view&pid=75)
 
-[Support Page](http://halilselcuk.blogspot.com/2016/07/mybb-profile-music-plugin.html)
+[Support Page](http://www.halilselcuk.net/2016/07/mybb-profile-music-plugin.html)
 
-[Profil Müziği Eklentisi Türkçe Bilgilendirme ve Yardım](https://halilselcuk.blogspot.com.tr/2016/07/mybb-profil-muzigi-eklentisi.html)
-
-Thanks for help to brother. :)
-
-Apologize for my bad English grammar. I hope it is understandable.
+[Profil Müziği Eklentisi Türkçe Bilgilendirme ve Yardım](http://www.halilselcuk.net/2016/07/mybb-profil-muzigi-eklentisi.html)
