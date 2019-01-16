@@ -1,8 +1,8 @@
-When install new themes MyBB will create new templates for new theme. But plugin codes is not automatically adds to the new templates. After change theme, you must add plugin template codes to new templates.
+When install new themes, MyBB will create new templates for new theme. But plugin codes will not be added automatically to new templates. After install or change your theme, you must add the plugin template codes to new templates.
 
 ## Add with Template Code Adder Feature
 You can add codes easily with this feature. 
-Go your plugin manager -> find Profile Music Plugin's descriptio -> look Theme Change section.
+Go your plugin manager -> find Profile Music Plugin's description -> look Theme Change section.
 
 ## Manually Add
 Template Code Adder feauture may be not work if your new theme not compatible with default theme. You can manually add codes.
