@@ -4,4 +4,4 @@ Code:
 `{$profilmuzigi}`
 
 ## Invalid Errors
-Remote connections may be disabled by your provider. Try disable verifiers and SoundCloud settings.
+Remote connections may be disabled by your provider. Try disable verifiers from plugin settings.
